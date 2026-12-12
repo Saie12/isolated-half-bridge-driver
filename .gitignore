@@ -1,4 +1,4 @@
-.copperpilot/tmp/
+.copperpilot/
 *.kicad_prl
 fp-info-cache
 *-backups/

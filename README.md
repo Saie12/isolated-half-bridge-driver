@@ -59,4 +59,8 @@ An isolated, high-current half-bridge motor driver designed in **KiCad 10** (`44
 
 ---
 
+## License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for the full text.
+
 *Designed by SAIESH*
