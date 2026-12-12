@@ -2340,7 +2340,7 @@
 
 (property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical" (at 314.96 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 314.96 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Samtec_TSW_PinHeader_2.54mm.pdf" (at 314.96 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "1x02 2.54mm Pitch Vertical Pin Header" (at 314.96 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "07cd6901-d482-4ff9-9aa1-be84ae7b7f8e")) (pin "2" (uuid "3004ccce-817c-4d1d-ba5f-90030be5bab7")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "J4") (unit 1)))) 
 
@@ -2358,7 +2358,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 79.7052 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 78.74 214.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/TDK_FG_Series_Radial_MLCC_Capacitors.pdf" (at 78.74 214.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "10 uF 50V Radial Ceramic/Disc Capacitor, P2.50mm" (at 78.74 214.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "df251858-22dc-4ea7-bb2f-80cae347ffd5")) (pin "2" (uuid "fc3cb5c3-6cf5-4bc4-a9c1-fdc903c4df25")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C6") (unit 1)))) 
 
@@ -2376,7 +2376,7 @@
 
 (property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm" (at 43.18 167.64 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 43.18 167.64 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/TE_282836-2_TerminalBlock_5mm.pdf" (at 43.18 167.64 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "2-Position 5.00mm Pitch Screw Terminal Block" (at 43.18 167.64 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "b306b56a-2cb4-471e-8dc8-bb3001a24e88")) (pin "1" (uuid "d76a01f6-091c-4947-93ab-b89731222ca0")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "J1") (unit 1)))) 
 
@@ -2406,7 +2406,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 207.518 93.98 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 205.74 93.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 205.74 93.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "1 kOhm 1/4W Axial Metal Film Resistor, DIN0204" (at 205.74 93.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "10bb888c-8654-4ca9-8968-e14abfb98328")) (pin "2" (uuid "2a2210d2-4846-4698-bb7a-24543e3f5dc2")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R7") (unit 1)))) 
 
@@ -2424,7 +2424,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 297.18 215.138 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 297.18 213.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 297.18 213.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "330 Ohm 1/4W Axial Metal Film Resistor, DIN0204" (at 297.18 213.36 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "00daa856-1792-41ed-bfc2-c4624500561e")) (pin "2" (uuid "b58fef7b-ad62-4d37-a86b-bf88b9c70809")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R9") (unit 1)))) 
 
@@ -2442,7 +2442,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 74.93 60.198 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 74.93 58.42 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 74.93 58.42 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "330 Ohm 1/4W Axial Metal Film Resistor, DIN0204" (at 74.93 58.42 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "4d557521-2c6e-4ca6-8d40-f511e2578117")) (pin "2" (uuid "dcf85897-3c0f-4720-a304-764c00e91ca2")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R1") (unit 1)))) 
 
@@ -2540,7 +2540,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 89.8652 172.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 88.9 168.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 88.9 168.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "0.1 uF (100 nF) 50V Ceramic Disc Capacitor, P2.50mm" (at 88.9 168.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "89a52bd1-345e-4812-a701-395b417102f3")) (pin "2" (uuid "208b2704-f0e4-41f6-9b8a-4d671ddef5a4")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C2") (unit 1)))) 
 
@@ -2558,7 +2558,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Radial_D5.0mm_H5.0mm_P2.00mm" (at 228.2952 76.2 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 227.33 72.39 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_148RUS_Electrolytic_Capacitors.pdf" (at 227.33 72.39 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "10 uF 50V Radial Electrolytic Capacitor, D5x11mm P2.00mm" (at 227.33 72.39 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "e912cbbf-1751-445d-a962-95a1ee66ebeb")) (pin "2" (uuid "ed29c922-d16b-44ab-a5ff-e74d240f05b0")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C7") (unit 1)))) 
 
@@ -2594,7 +2594,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 236.22 221.9452 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 240.03 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 240.03 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "100 nF 50V Ceramic Disc Capacitor, P2.50mm" (at 240.03 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "475ae034-a73d-453a-accb-5e926af1ae99")) (pin "2" (uuid "ba32fad1-86b5-4301-ace7-9c0d1a89048a")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C34") (unit 1)))) 
 
@@ -2612,7 +2612,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 287.3248 217.17 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 288.29 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 288.29 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "100 nF 50V Ceramic Disc Capacitor, P2.50mm" (at 288.29 220.98 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "44c70226-7b90-4c75-832e-953a8dc0a650")) (pin "2" (uuid "f9932724-166c-4de0-80ff-2012c0ed7103")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C11") (unit 1)))) 
 
@@ -2630,7 +2630,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 83.058 248.92 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 81.28 248.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 81.28 248.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "10 kOhm 1/4W Axial Metal Film Resistor, DIN0204" (at 81.28 248.92 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "4bf1891f-b13e-4e5b-981d-dff28bd54c00")) (pin "2" (uuid "c93222e7-b02a-4e76-8a84-b54b5c6f34d2")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R5") (unit 1)))) 
 
@@ -2722,7 +2722,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 74.93 113.538 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 74.93 111.76 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 74.93 111.76 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "330 Ohm 1/4W Axial Metal Film Resistor, DIN0204" (at 74.93 111.76 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "4d557521-2c6e-4ca6-8d40-f511e2578119")) (pin "2" (uuid "dcf85897-3c0f-4720-a304-764c00e91ca4")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R2") (unit 1)))) 
 
@@ -2770,7 +2770,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 120.3452 173.99 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 119.38 170.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 119.38 170.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "0.1 uF (100 nF) 50V Ceramic Disc Capacitor, P2.50mm" (at 119.38 170.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "6ff8c872-5ce5-43a7-862a-b8032867831d")) (pin "2" (uuid "d6a1dc34-500d-4d10-8cf8-f37c2e734938")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C5") (unit 1)))) 
 
@@ -2788,7 +2788,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 207.518 69.85 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 205.74 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 205.74 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "1 kOhm 1/4W Axial Metal Film Resistor, DIN0204" (at 205.74 69.85 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "10bb888c-8654-4ca9-8968-e14abfb9832c")) (pin "2" (uuid "2a2210d2-4846-4698-bb7a-24543e3f5dc6")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R8") (unit 1)))) 
 
@@ -2806,7 +2806,7 @@
 
 (property "Footprint" "TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-02P_1x02_P5.00mm" (at 311.15 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 311.15 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/TE_282836-2_TerminalBlock_5mm.pdf" (at 311.15 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "2-Position 5.00mm Pitch Screw Terminal Block" (at 311.15 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "75b765a7-fc9d-4501-b191-37e658efb18f")) (pin "1" (uuid "be82b0e6-d8ef-4db9-abb7-679df92c459c")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "J2") (unit 1)))) 
 
@@ -2866,7 +2866,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 250.952 170.18 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 252.73 170.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 252.73 170.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "10 Ohm 1/4W Axial Metal Film Resistor, DIN0204" (at 252.73 170.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "ea2ace1a-27cd-4684-ae62-e9a38d7d549a")) (pin "1" (uuid "fcf1da90-b6ce-4517-81b5-dc7071991f3f")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R26") (unit 1)))) 
 
@@ -2884,7 +2884,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 272.7452 204.47 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 271.78 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 271.78 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "1 nF 50V Ceramic Disc Capacitor, P2.50mm" (at 271.78 200.66 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b6e7a005-822e-4b52-a64d-5e27c95ec23c")) (pin "2" (uuid "40e4f5ce-d783-4d08-a69a-9fe2befe0b82")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C26") (unit 1)))) 
 
@@ -2902,7 +2902,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 121.6152 59.69 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 120.65 55.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 120.65 55.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "0.1 uF (100 nF) 50V Ceramic Disc Capacitor, P2.50mm" (at 120.65 55.88 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "d40a89a7-f421-4699-8ede-a60b63ef9032")) (pin "2" (uuid "7ca852b4-3d1c-4a05-ac53-f4b6ca03fd5f")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C14") (unit 1)))) 
 
@@ -2920,7 +2920,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 266.3952 87.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 265.43 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/TDK_FG_Series_Radial_MLCC_Capacitors.pdf" (at 265.43 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "1 uF 50V Disc/MLCC Capacitor, P2.50mm" (at 265.43 83.82 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "ed53c788-9211-4d84-92b8-5ed82387b1d4")) (pin "2" (uuid "1d51e220-2d07-4f64-ac45-334e32f83a77")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C3") (unit 1)))) 
 
@@ -2950,7 +2950,7 @@
 
 (property "Footprint" "Capacitor_THT:CP_Radial_D10.0mm_P5.00mm" (at 321.0052 85.09 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 320.04 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_148RUS_Electrolytic_Capacitors.pdf" (at 320.04 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "1000 uF 25V Radial Electrolytic Capacitor, D10x16mm P5.00mm" (at 320.04 81.28 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "1732455f-785a-4124-9b1f-da778f04679b")) (pin "1" (uuid "c846d5dd-178b-4fab-b19b-b074ef5ec7c6")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C10") (unit 1)))) 
 
@@ -2968,7 +2968,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 83.058 262.89 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 81.28 262.89 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 81.28 262.89 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "10 kOhm 1/4W Axial Metal Film Resistor, DIN0204" (at 81.28 262.89 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "31edccfe-0f89-4b73-8801-92c01b354c91")) (pin "2" (uuid "512c7da8-f2cc-46df-ac83-1b99d18a1fc6")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R6") (unit 1)))) 
 
@@ -2986,7 +2986,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 90.678 101.6 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 88.9 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 88.9 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "1 kOhm 1/4W Axial Metal Film Resistor, DIN0204" (at 88.9 101.6 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "fff79fc9-bb6d-4246-917b-eced816c6836")) (pin "2" (uuid "14c85838-d5a1-412e-8cb7-60b8b676f88a")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R4") (unit 1)))) 
 
@@ -3004,7 +3004,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 121.6152 110.49 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 120.65 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 120.65 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "0.1 uF (100 nF) 50V Ceramic Disc Capacitor, P2.50mm" (at 120.65 106.68 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "232fd5d9-0ec6-4302-a544-cb878bc0dfac")) (pin "2" (uuid "06a220aa-5dd2-4696-ae55-ca62c5007dda")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C13") (unit 1)))) 
 
@@ -3058,7 +3058,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 220.6752 201.93 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 219.71 198.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 219.71 198.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "1 nF 50V Ceramic Disc Capacitor, P2.50mm" (at 219.71 198.12 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b6e7a005-822e-4b52-a64d-5e27c95ec23d")) (pin "2" (uuid "40e4f5ce-d783-4d08-a69a-9fe2befe0b83")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C27") (unit 1)))) 
 
@@ -3088,7 +3088,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 290.83 74.168 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 290.83 72.39 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 290.83 72.39 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "22 Ohm 1/4W Axial Metal Film Resistor, DIN0204" (at 290.83 72.39 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "925965b4-b3c5-40d6-8e1e-423f43f62d7f")) (pin "2" (uuid "c29db061-6899-4d00-aa66-7660aeae86ad")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R13") (unit 1)))) 
 
@@ -3130,7 +3130,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 237.1852 67.31 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 236.22 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 236.22 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "0.1 uF (100 nF) 50V Ceramic Disc Capacitor, P2.50mm" (at 236.22 63.5 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "dae95a9a-2ea3-42c9-8fdb-97c80fad4617")) (pin "2" (uuid "f19bfd12-3e6c-4d36-ad1a-bc8e4a28d964")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C4") (unit 1)))) 
 
@@ -3148,7 +3148,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 78.4352 172.72 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 77.47 168.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/TDK_FG_Series_Radial_MLCC_Capacitors.pdf" (at 77.47 168.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "10 uF 50V Radial Ceramic/Disc Capacitor, P2.50mm" (at 77.47 168.91 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "1d61887a-20ec-4f2c-a72c-3acf23ecfcfe")) (pin "2" (uuid "1cef4781-7898-4a3a-8c91-8185ea35ad92")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C1") (unit 1)))) 
 
@@ -3166,7 +3166,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 240.792 170.18 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 242.57 170.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 242.57 170.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "10 Ohm 1/4W Axial Metal Film Resistor, DIN0204" (at 242.57 170.18 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "ea2ace1a-27cd-4684-ae62-e9a38d7d549b")) (pin "1" (uuid "fcf1da90-b6ce-4517-81b5-dc7071991f40")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R25") (unit 1)))) 
 
@@ -3202,7 +3202,7 @@
 
 (property "Footprint" "TerminalBlock:TerminalBlock_Xinya_XY308-2.54-2P_1x02_P2.54mm_Horizontal" (at 36.83 60.96 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 36.83 60.96 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/TE_282834-2_TerminalBlock_2.54mm.pdf" (at 36.83 60.96 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "2-Position 2.54mm Pitch Screw Terminal Block" (at 36.83 60.96 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "2" (uuid "2be0dc87-7522-4f79-9784-b7b1d459eb87")) (pin "1" (uuid "5c7750ff-af5b-4672-8c86-6bd2d9fd016a")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "J3") (unit 1)))) 
 
@@ -3244,7 +3244,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 91.1352 218.44 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 90.17 214.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 90.17 214.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "0.1 uF (100 nF) 50V Ceramic Disc Capacitor, P2.50mm" (at 90.17 214.63 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "bc6f114a-4208-4e09-bf8b-429308d5699d")) (pin "2" (uuid "4b6e0c20-09ea-4643-b6f6-9b1e3cfee442")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C8") (unit 1)))) 
 
@@ -3328,7 +3328,7 @@
 
 (property "Footprint" "Resistor_SMD:R_4020_10251Metric" (at 248.92 160.782 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 248.92 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_WSLP4026_2mOhm_Shunt.pdf" (at 248.92 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "2 mOhm (R002) Current Sense Shunt Resistor, 4020 (10251 Metric)" (at 248.92 162.56 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "e0908a5d-60bf-47fb-b4d5-65055a073534")) (pin "2" (uuid "aff31ba3-2797-422e-b488-38098a23bc57")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R19") (unit 1)))) 
 
@@ -3346,7 +3346,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 290.83 104.648 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 290.83 102.87 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 290.83 102.87 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "22 Ohm 1/4W Axial Metal Film Resistor, DIN0204" (at 290.83 102.87 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "925965b4-b3c5-40d6-8e1e-423f43f62d82")) (pin "2" (uuid "c29db061-6899-4d00-aa66-7660aeae86b0")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R14") (unit 1)))) 
 
@@ -3364,7 +3364,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 243.84 185.1152 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 247.65 184.15 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 247.65 184.15 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "10 nF 50V Ceramic Disc Capacitor, P2.50mm" (at 247.65 184.15 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "8cac10fa-39b7-48f7-a2ad-dcf624abae57")) (pin "2" (uuid "683872c0-5e72-4014-9198-496705856c56")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C19") (unit 1)))) 
 
@@ -3382,7 +3382,7 @@
 
 (property "Footprint" "Resistor_THT:R_Axial_DIN0204_L3.6mm_D1.6mm_P1.90mm_Vertical" (at 93.218 49.53 90) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 91.44 49.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Yageo_MFR_Series_1_4W_Resistors.pdf" (at 91.44 49.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "1 kOhm 1/4W Axial Metal Film Resistor, DIN0204" (at 91.44 49.53 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "b2952686-c8e8-40b8-b630-64f23a9ff2a7")) (pin "2" (uuid "b6d66b31-6328-499a-881e-3d47d12da560")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "R3") (unit 1)))) 
 
@@ -3400,7 +3400,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 121.6152 219.71 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 120.65 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 120.65 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "0.1 uF (100 nF) 50V Ceramic Disc Capacitor, P2.50mm" (at 120.65 215.9 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "06241260-f68f-4718-a895-0b76d56b50e6")) (pin "2" (uuid "6ff0c8b4-b159-41dc-b258-890964b31a26")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C9") (unit 1)))) 
 
@@ -3418,7 +3418,7 @@
 
 (property "Footprint" "Capacitor_THT:C_Disc_D3.0mm_W2.0mm_P2.50mm" (at 233.3752 236.22 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
-(property "Datasheet" "~" (at 232.41 232.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
+(property "Datasheet" "datasheets/Vishay_S_Series_Ceramic_Disc_Capacitors.pdf" (at 232.41 232.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) 
 
 (property "Description" "100 nF 50V Ceramic Disc Capacitor, P2.50mm" (at 232.41 232.41 0) (hide yes) (show_name no) (do_not_autoplace no) (effects (font (size 1.27 1.27)))) (pin "1" (uuid "457624f5-59af-41d0-b948-6e1221f3d04c")) (pin "2" (uuid "32009da6-02ad-4dcf-beea-d3a6213473ae")) (instances (project "motor driver" (path "/c1625760-aca2-46c9-9771-e8b1d2d86fbb" (reference "C35") (unit 1)))) 
 
