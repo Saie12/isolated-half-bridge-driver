@@ -2,6 +2,17 @@
 
 An isolated, high-current half-bridge motor driver designed in **KiCad 10** (`44.1 mm × 62.65 mm`, 2-layer PCB) featuring optical isolation, bootstrapped high/low-side MOSFET gate drive, and bidirectional shunt current sensing.
 
+<p align="center">
+  <img src="Docs/images/pcb-iso.png" alt="3D Isometric View" width="85%" />
+  <br />
+  <em>Isometric 3D view of the assembled 2-layer PCB</em>
+</p>
+
+| Top 3D View | Bottom 3D View |
+| :---: | :---: |
+| ![Top 3D View](Docs/images/pcb-top.png) | ![Bottom 3D View](Docs/images/pcb-bottom.png) |
+| *Top side (`F.Cu` / `F.SilkS`)* | *Bottom side (`B.Cu` / `B.SilkS`: "Designed by SAIESH")* |
+
 ---
 
 ## Key Features
@@ -26,7 +37,7 @@ An isolated, high-current half-bridge motor driver designed in **KiCad 10** (`44
 │   ├── symbols/                    # Local KiCad symbol libraries (motor_driver.kicad_sym, IRFZ44N.kicad_sym)
 │   ├── footprints/                 # Local KiCad footprint library (motor_driver.pretty/)
 │   └── 3dmodels/                   # Local STEP 3D models linked via ${KIPRJMOD}/libs/3dmodels/
-├── datasheets/                     # Component datasheets (AD8418, LMH6611, 6N137, AMS1117, IR2101, IRFZ44N, 1N5819)
+├── datasheets/                     # Datasheets for all 25 BOM line items (15 PDFs)
 ├── manufacturing/
 │   ├── gerbers/                    # Gerber X2 fabrication files
 │   ├── drill/                      # Excellon drill & map files
@@ -34,6 +45,7 @@ An isolated, high-current half-bridge motor driver designed in **KiCad 10** (`44
 │   ├── bom/                        # Grouped BOM with MPN/LCSC fields (motor_driver-bom.csv)
 │   └── motor_driver-gerbers.zip    # Ready-to-upload Gerber + drill archive
 └── Docs/
+    ├── images/                     # 3D PCB renders (pcb-top.png, pcb-bottom.png, pcb-iso.png)
     └── Readme.md                   # Detailed architecture & BOM notes
 ```
 
