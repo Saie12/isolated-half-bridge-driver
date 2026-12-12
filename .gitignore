@@ -1,5 +1,6 @@
 .copperpilot/
 *.kicad_prl
+*.lck
 fp-info-cache
 *-backups/
 .history/
