@@ -1,0 +1,130 @@
+(footprint "C_Radial_D5.0mm_H5.0mm_P2.00mm"
+		(layer "F.Cu")
+		(descr "C, Radial series, Radial, pin pitch=2.00mm, diameter=5mm, height=5mm, Non-Polar Electrolytic Capacitor")
+		(tags "C Radial series Radial pin pitch 2.00mm diameter 5mm height 5mm Non-Polar Electrolytic Capacitor")
+		(property "Reference" "C7"
+			(at 1 -3.75 90)
+			(layer "F.SilkS")
+			(uuid "556ae5cb-9710-4b30-9685-64b3b4c1a5f4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "10uF"
+			(at 1 3.75 90)
+			(layer "F.Fab")
+			(uuid "f3e235e2-48aa-4bcf-9955-949fb7d23f2c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c07131ae-9496-4a78-86cf-3c879de4e36e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "12ac2703-76d8-4009-8745-d50f071f8991")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "CP_*")
+		(sheetname "/")
+		(sheetfile "FOC drive v2.1.kicad_sch")
+		(attr through_hole)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_circle
+			(center 1 0)
+			(end 3.620001 0)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.SilkS")
+			(uuid "f8906b4c-b1c4-40fa-9c95-1c9acfc4a069")
+		)
+		(fp_circle
+			(center 1 0)
+			(end 3.749999 0)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.CrtYd")
+			(uuid "777c4be0-3ab1-4218-812b-438a53031d06")
+		)
+		(fp_circle
+			(center 1 0)
+			(end 3.5 0)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(fill no)
+			(layer "F.Fab")
+			(uuid "f78ca477-3a30-443a-9553-3f5467a6cca9")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 1 0 90)
+			(layer "F.Fab")
+			(uuid "a5853a72-8261-4163-93f2-2c1bfc1d22f8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" thru_hole circle
+			(at 0 0 90)
+			(size 1.2 1.2)
+			(drill 0.6)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "passive")
+			(uuid "62eb930d-ddc8-41d8-a6ff-fb1e354c97ac")
+		)
+		(pad "2" thru_hole circle
+			(at 2.000001 0 90)
+			(size 1.2 1.2)
+			(drill 0.6)
+			(layers "*.Cu" "*.Mask")
+			(remove_unused_layers no)
+			(pintype "passive")
+			(uuid "650ef8d8-3484-4aa9-b50f-0cfb89034568")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/3dmodels/C_Radial_D5.0mm_H5.0mm_P2.00mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)

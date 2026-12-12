@@ -1,0 +1,270 @@
+(footprint "SOT-223-3_TabPin2"
+		(layer "F.Cu")
+		(descr "module CMS SOT223 4 pins")
+		(tags "CMS SOT")
+		(property "Reference" "U6"
+			(at 0 -4.500001 90)
+			(layer "F.SilkS")
+			(uuid "f35d58b8-63ec-4fc4-9190-43a64465ef36")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "AMS1117-5.0"
+			(at 0 4.500001 90)
+			(layer "F.Fab")
+			(uuid "ccdaf8ee-ef1f-4009-9bf1-ad9e7eed0eb8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.advanced-monolithic.com/pdf/ds1117.pdf"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ea9171a-b2c2-4e06-8605-193aa53c9e98")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "1A Low Dropout regulator, positive, 5.0V fixed output, SOT-223"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "92a5858f-ff03-4f0d-b099-ccbeb633d7fe")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "SOT?223*TabPin2*")
+		(sheetname "/")
+		(sheetfile "FOC drive v2.1.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -1.85 -3.410001)
+			(end 1.91 -3.41)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "8a2dca47-881f-4668-9fae-e1d8c08b87a7")
+		)
+		(fp_line
+			(start 1.91 -3.41)
+			(end 1.91 -2.150001)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "60a9be6d-4c29-44bf-a17b-594cf15602b3")
+		)
+		(fp_line
+			(start 1.91 3.41)
+			(end 1.91 2.150001)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7597cd31-7e28-45b4-ae49-72cea4dfc85e")
+		)
+		(fp_line
+			(start -1.85 3.410001)
+			(end 1.91 3.41)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "dc70d0d0-f79f-4cdd-b34a-1989ca544628")
+		)
+		(fp_poly
+			(pts
+				(xy -3.13 -3.31) (xy -3.37 -3.64) (xy -2.89 -3.64) (xy -3.13 -3.31)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "20228930-db2f-466b-96f3-cedc1e1ed9c5")
+		)
+		(fp_line
+			(start 4.4 -3.6)
+			(end -4.4 -3.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "53dc37d3-e9c0-408e-be8e-6f5dc6f9ca3b")
+		)
+		(fp_line
+			(start -4.4 -3.6)
+			(end -4.4 3.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "793f7395-3c14-471c-a089-d0a89f98ad71")
+		)
+		(fp_line
+			(start 4.4 3.6)
+			(end 4.4 -3.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "b0dc1b9a-32ab-47d5-a64e-a53efdf41975")
+		)
+		(fp_line
+			(start -4.4 3.6)
+			(end 4.4 3.6)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "e7e42bc7-90c3-4a6e-b7f3-4ced0b874ea3")
+		)
+		(fp_line
+			(start 1.85 -3.35)
+			(end 1.85 3.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "325154e1-021d-49da-8532-56dc36081b24")
+		)
+		(fp_line
+			(start -0.85 -3.35)
+			(end 1.85 -3.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1c563394-6737-4799-aa00-8418e8ff9082")
+		)
+		(fp_line
+			(start -1.85 -2.349999)
+			(end -0.85 -3.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "e66dc805-d6d2-4da9-ac62-88b38fed120f")
+		)
+		(fp_line
+			(start -1.85 -2.349999)
+			(end -1.85 3.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "cce7544d-8f0a-4360-8e7f-0cffc3f33614")
+		)
+		(fp_line
+			(start -1.85 3.35)
+			(end 1.85 3.35)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "8db568d2-7907-4ce9-be48-9abe8e44d211")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0.635 1.778 0)
+			(layer "F.Fab")
+			(uuid "3bf9a441-4202-455b-bf2e-087b88a15a2b")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -3.15 -2.3 90)
+			(size 2 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(pinfunction "GND")
+			(pintype "power_in")
+			(uuid "870939c2-cfed-4779-bbf1-d23f8c837483")
+		)
+		(pad "2" smd roundrect
+			(at -3.149999 0 90)
+			(size 2 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(pinfunction "VO")
+			(pintype "power_out")
+			(uuid "ee46fee5-fc43-4e8c-ae14-954a41a3f18d")
+		)
+		(pad "2" smd roundrect
+			(at 3.149999 0 90)
+			(size 2 3.8)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(pinfunction "VO")
+			(pintype "power_out")
+			(teardrops
+				(best_length_ratio 0.5)
+				(max_length 1)
+				(best_width_ratio 1)
+				(max_width 2)
+				(curved_edges no)
+				(filter_ratio 0.9)
+				(enabled yes)
+				(allow_two_segments yes)
+				(prefer_zone_connections yes)
+			)
+			(uuid "55bf86f5-be2c-4cc5-908b-6ef9a18ec44e")
+		)
+		(pad "3" smd roundrect
+			(at -3.15 2.3 90)
+			(size 2 1.5)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.25)
+			(pinfunction "VI")
+			(pintype "power_in")
+			(uuid "12194a8c-7257-41b4-b28c-fcfd965b200e")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/3dmodels/SOT-223.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)

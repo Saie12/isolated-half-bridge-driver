@@ -1,0 +1,195 @@
+(footprint "R_4020_10251Metric"
+		(layer "F.Cu")
+		(descr "Resistor SMD 4020 (10251 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://datasheet.octopart.com/HVC0603T5004FET-Ohmite-datasheet-26699797.pdf), generated with kicad-footprint-generator")
+		(tags "resistor")
+		(property "Reference" "R19"
+			(at 2.035501 -3.763 90)
+			(layer "F.SilkS")
+			(uuid "5fb2fc94-35bf-4f6c-9c60-0f05946adde8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "R002"
+			(at 0 3.599999 90)
+			(layer "F.Fab")
+			(uuid "dcdcc942-2394-425d-9df7-258c0284de32")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "17e88ebd-66c8-48e4-8d06-3baeeafc3c06")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6de9e88f-c5fa-496e-ae7e-9995d52b2d1f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property ki_fp_filters "R_*")
+		(sheetname "/")
+		(sheetfile "FOC drive v2.1.kicad_sch")
+		(attr smd)
+		(duplicate_pad_numbers_are_jumpers no)
+		(fp_line
+			(start -3.886252 -2.66)
+			(end 3.886252 -2.66)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "f6421cb8-5ba4-4d12-af9f-dd214a0e360e")
+		)
+		(fp_line
+			(start -3.886252 2.66)
+			(end 3.886252 2.66)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "ab80b96a-b1d2-4fe5-a437-2a8e54eace4f")
+		)
+		(fp_line
+			(start 5.8 -2.9)
+			(end 5.8 2.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "1169d8d2-64c6-485f-b4c1-664c8fc6d94b")
+		)
+		(fp_line
+			(start -5.8 -2.9)
+			(end 5.8 -2.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "18545c94-db2b-4e84-94a6-dc8699148335")
+		)
+		(fp_line
+			(start 5.8 2.9)
+			(end -5.8 2.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "5633ae36-391f-45d5-b92f-2dbf6dfed55c")
+		)
+		(fp_line
+			(start -5.8 2.9)
+			(end -5.8 -2.9)
+			(stroke
+				(width 0.05)
+				(type solid)
+			)
+			(layer "F.CrtYd")
+			(uuid "f0ab5a66-6a8e-4526-ad0d-19882c6598fa")
+		)
+		(fp_line
+			(start 5.1 -2.55)
+			(end 5.1 2.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "628846c5-46a9-4bcc-aa82-b609a19a7a58")
+		)
+		(fp_line
+			(start -5.1 -2.55)
+			(end 5.1 -2.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "96952f8c-a949-4364-aad1-0e64bacf374b")
+		)
+		(fp_line
+			(start 5.1 2.55)
+			(end -5.1 2.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4f7e3952-af34-46af-a7f3-d4bb4ecdc330")
+		)
+		(fp_line
+			(start -5.1 2.55)
+			(end -5.1 -2.55)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "1c73fde4-081f-414d-a838-d807b6f38cd9")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0 0 90)
+			(layer "F.Fab")
+			(uuid "5897818c-49a2-433f-afcf-26c2392fdec9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "1" smd roundrect
+			(at -4.812499 0 90)
+			(size 1.475 5.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.169492)
+			(pintype "passive")
+			(uuid "7a8e6a62-f0cf-4f54-95a2-2795b8d36294")
+		)
+		(pad "2" smd roundrect
+			(at 4.812499 0 90)
+			(size 1.475 5.3)
+			(layers "F.Cu" "F.Mask" "F.Paste")
+			(roundrect_rratio 0.169492)
+			(pintype "passive")
+			(uuid "65b4c981-37ea-40e2-a031-f3d0bf22c44a")
+		)
+		(embedded_fonts no)
+		(model "${KIPRJMOD}/libs/3dmodels/R_4020_10251Metric.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
+	)
