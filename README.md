@@ -1,37 +1,50 @@
 # Isolated Half-Bridge Motor Driver
 
-A robust, single half-bridge motor driver featuring galvanic PWM isolation and high-resolution bidirectional current sensing. Designed to safely interface a microcontroller with high-voltage motor rails while providing precise analog current feedback.
+An isolated, high-current half-bridge motor driver designed in **KiCad 10** (`44.1 mm × 62.65 mm`, 2-layer PCB) featuring optical isolation, bootstrapped high/low-side MOSFET gate drive, and bidirectional shunt current sensing.
 
-<img width="600" height="400" alt="image" src="https://github.com/user-attachments/assets/5f96d560-fb88-4191-8479-8bd30e3e32d0" />
+---
 
-## Project Status
-- **Hardware:** Complete (KiCad schematic and PCB layout finalized).
-- **Firmware:** C++ driver code currently in development.
+## Key Features
 
-## Key Hardware Specifications
-* **Gate Driver:** IR2101 with bootstrap topology (1N5819 diode / 1uF cap).
-* **Power Stage:** 2x IRFZ44N N-Channel MOSFETs with 1000uF bulk smoothing.
-* **Galvanic Isolation:** 2x 6N137 high-speed optocouplers protecting the logic side.
-* **Current Sensing:** AD8418 bidirectional amplifier across an R002 milliohm shunt, heavily filtered (10Ω/10nF/1nF).
-* **Reference Voltage:** Buffered 1.65V rail generated via MCP6002 for center-biased bidirectional sensing.
+- **Half-Bridge Power Stage**: Dual **IRFZ44N** (55 V, 49 A) N-channel MOSFETs (`Q1`, `Q2`) with `22 Ω` gate resistors (`R13`, `R14`) and `1000 µF` bulk DC-link capacitance (`C10`).
+- **Gate Driver & Bootstrap**: **IR2101** high/low-side gate driver (`U8`) with **1N5819** Schottky bootstrap diode (`D3`) and `1 µF` / `0.1 µF` bootstrap/supply decoupling (`C3`, `C4`, `C7`).
+- **Optical Isolation**: Dual **6N137** high-speed 10 MBd logic optocouplers (`U4`, `U11`) isolating the `3.3 V` logic inputs (`J3`) from the power stage.
+- **Bidirectional Current Sensing**: `2 mΩ` (`R002`, 4020 shunt `R19`) low-side current sense resistor paired with an **AD8418** (20 V/V, `U1`) current sense amplifier and **LMH6611** (`U2`) `1.65 V` mid-rail reference buffer, output on `J4`.
+- **On-Board Power Regulation**: **AMS1117-5.0** (`U6`) and **AMS1117-3.3** (`U5`) LDO regulators powered from `+BATT` (`J1`).
 
-## Interface & Pinout
-
-### Logic Side (Low Voltage)
-* **PWM_H / PWM_L:** 2-Channel high-speed logic inputs (isolated via 6N137).
-* **I_SENSE_OUT:** Amplified analog voltage representing motor current (centered at 1.65V).
-* **VCC_LOGIC:** Input for the onboard LDO stepping down to power the opto-secondaries and IR2101.
-* **GND:** Logic ground.
-
-### Power Side (High Voltage)
-* **MOTOR_V+:** Main high-voltage power rail.
-* **MOTOR_OUT:** Half-bridge switching output to the motor.
-* **GND_PWR:** Power ground (isolated from logic ground).
+---
 
 ## Repository Structure
-* `/Hardware` - KiCad project files (`.kicad_pro`, `.kicad_sch`, `.kicad_pcb`).
-* `/Docs` - PDF schematics, board renders, and full CSV Bill of Materials.
-* `/Firmware` - Placeholder for the upcoming C++ hardware abstraction and control classes. 
 
-## Usage Notes
-The design utilizes a bootstrap capacitor (C3) for the high-side MOSFET. The low-side MOSFET must be periodically pulsed on to recharge the bootstrap capacitor; do not attempt 100% duty cycle on the high side.
+```text
+├── motor driver.kicad_pro          # KiCad 10 project file
+├── motor driver.kicad_sch          # Schematic (MPN, Manufacturer, LCSC, Datasheet fields populated)
+├── motor driver.kicad_pcb          # 2-layer PCB (44.1 x 62.65 mm, B.SilkS: "Designed by SAIESH")
+├── sym-lib-table                   # Project-local symbol library table
+├── fp-lib-table                    # Project-local footprint library table
+├── libs/
+│   ├── symbols/                    # Local KiCad symbol libraries (motor_driver.kicad_sym, IRFZ44N.kicad_sym)
+│   ├── footprints/                 # Local KiCad footprint library (motor_driver.pretty/)
+│   └── 3dmodels/                   # Local STEP 3D models linked via ${KIPRJMOD}/libs/3dmodels/
+├── datasheets/                     # Component datasheets (AD8418, LMH6611, 6N137, AMS1117, IR2101, IRFZ44N, 1N5819)
+├── manufacturing/
+│   ├── gerbers/                    # Gerber X2 fabrication files
+│   ├── drill/                      # Excellon drill & map files
+│   ├── cpl/                        # Pick-and-place CPL (motor_driver-pos.csv)
+│   ├── bom/                        # Grouped BOM with MPN/LCSC fields (motor_driver-bom.csv)
+│   └── motor_driver-gerbers.zip    # Ready-to-upload Gerber + drill archive
+└── Docs/
+    └── Readme.md                   # Detailed architecture & BOM notes
+```
+
+---
+
+## Verification Summary
+
+- **ERC**: `0` errors, `1` pre-existing warning (`multiple_net_names` on `GND` / `p-`).
+- **DRC**: `0` unconnected items (`100%` routed); `7` pre-existing `schematic_parity` errors from 4 unannotated `REF**` M3 mounting holes; `28` pre-existing warnings preserved without altering original routing or placement.
+- **3D Models**: `43 / 46` components linked to local STEP models (`J1`, `J2`, `J3` terminal block STEP models not included in KiCad 10 stock libraries).
+
+---
+
+*Designed by SAIESH*

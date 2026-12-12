@@ -1,0 +1,23 @@
+%TF.GenerationSoftware,KiCad,Pcbnew,10.0.8*%
+%TF.CreationDate,2026-12-12T13:22:28+05:30*%
+%TF.ProjectId,motor driver,6d6f746f-7220-4647-9269-7665722e6b69,rev?*%
+%TF.SameCoordinates,Original*%
+%TF.FileFunction,Profile,NP*%
+%FSLAX46Y46*%
+G04 Gerber Fmt 4.6, Leading zero omitted, Abs format (unit mm)*
+G04 Created by KiCad (PCBNEW 10.0.8) date 2026-12-12 13:22:28*
+%MOMM*%
+%LPD*%
+G01*
+G04 APERTURE LIST*
+%TA.AperFunction,Profile*%
+%ADD10C,0.050000*%
+%TD*%
+G04 APERTURE END LIST*
+D10*
+X103251000Y-35078600D02*
+X148209000Y-35078600D01*
+X148209000Y-98537000D01*
+X103251000Y-98537000D01*
+X103251000Y-35078600D01*
+M02*
