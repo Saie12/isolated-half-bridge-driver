@@ -43876,4 +43876,4 @@
 
 (xy 115.272458 89.111959) 
 
-(xy 115.324561 89.100892)))) (embedded_fonts no))
+(xy 115.324561 89.100892)))) (embedded_fonts no) (gr_text "Designed by SAIESH" (at 126.0 37.3 0.0) (layer B.SilkS) (uuid "3d15518f-cb02-4c59-a948-0379996af9cd") (effects (font (size 1.0 1.0) (thickness 0.15)) (justify mirror))))
